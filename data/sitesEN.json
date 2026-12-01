@@ -12337,6 +12337,26 @@
     "destination_host": "wiki.gg"
   },
   {
+    "id": "en-sovereigntower",
+    "origins_label": "Sovereign Tower Fandom Wiki",
+    "origins": [
+      {
+        "origin": "Sovereign Tower Fandom Wiki",
+        "origin_base_url": "sovereign-tower.fandom.com",
+        "origin_content_path": "/wiki/",
+        "origin_main_page": "Sovereign_Tower_Wiki"
+      }
+    ],
+    "destination": "Sovereign Tower Wiki",
+    "destination_base_url": "sovereigntower.wiki.gg",
+    "destination_platform": "mediawiki",
+    "destination_icon": "sovereigntowerwiki.png",
+    "destination_main_page": "Sovereign_Tower_Wiki",
+    "destination_search_path": "/index.php",
+    "destination_content_path": "/wiki/",
+    "destination_host": "wiki.gg"
+  },
+  {
     "id": "en-spaceengineers",
     "origins_label": "Space Engineers Fandom Wiki",
     "origins": [
