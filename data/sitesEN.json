@@ -9914,23 +9914,28 @@
   },
   {
     "id": "en-palia",
-    "origins_label": "Palia Fandom Wiki",
+    "origins_label": "Palia Wikis",
     "origins": [
       {
         "origin": "Palia Fandom Wiki",
         "origin_base_url": "palia.fandom.com",
         "origin_content_path": "/wiki/",
         "origin_main_page": "Palia_Wiki"
+      },
+      {
+        "origin": "Palia Wiki",
+        "origin_base_url": "palia.wiki.gg",
+        "origin_content_path": "/wiki/",
+        "origin_main_page": "Palia_Wiki"
       }
     ],
-    "destination": "Palia Wiki",
-    "destination_base_url": "palia.wiki.gg",
+    "destination": "Official Palia Wiki",
+    "destination_base_url": "paliawiki.org",
     "destination_platform": "mediawiki",
     "destination_icon": "paliawiki.png",
     "destination_main_page": "Palia_Wiki",
     "destination_search_path": "/index.php",
-    "destination_content_path": "/wiki/",
-    "destination_host": "wiki.gg",
+    "destination_content_path": "/-/",
     "tags": [
       "official"
     ]
