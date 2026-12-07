@@ -8697,6 +8697,26 @@
     "destination_host": "Miraheze"
   },
   {
+    "id": "en-militsioner",
+    "origins_label": "Militsioner Fandom Wiki",
+    "origins": [
+      {
+        "origin": "Militsioner Fandom Wiki",
+        "origin_base_url": "militsioner.fandom.com",
+        "origin_content_path": "/wiki/",
+        "origin_main_page": "Militsioner_Wiki"
+      }
+    ],
+    "destination": "Militsioner Wiki",
+    "destination_base_url": "militsioner.wiki.gg",
+    "destination_platform": "mediawiki",
+    "destination_icon": "militsionerwiki.png",
+    "destination_main_page": "Militsioner_Wiki",
+    "destination_search_path": "/index.php",
+    "destination_content_path": "/wiki/",
+    "destination_host": "wiki.gg"
+  },
+  {
     "id": "en-milkseries",
     "origins_label": "Milk Series Fandom Wiki",
     "origins": [
