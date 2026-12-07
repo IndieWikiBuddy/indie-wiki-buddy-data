@@ -9924,13 +9924,12 @@
       }
     ],
     "destination": "Palia Wiki",
-    "destination_base_url": "palia.wiki.gg",
+    "destination_base_url": "paliawiki.org",
     "destination_platform": "mediawiki",
     "destination_icon": "paliawiki.png",
     "destination_main_page": "Palia_Wiki",
-    "destination_search_path": "/index.php",
-    "destination_content_path": "/wiki/",
-    "destination_host": "wiki.gg",
+    "destination_search_path": "/",
+    "destination_content_path": "/-/",
     "tags": [
       "official"
     ]
