@@ -10230,6 +10230,26 @@
     ]
   },
   {
+    "id": "en-phoenotopia",
+    "origins_label": "Phoenotopia Fandom Wiki",
+    "origins": [
+      {
+        "origin": "Phoenotopia Fandom Wiki",
+        "origin_base_url": "phoenotopia.fandom.com",
+        "origin_content_path": "/wiki/",
+        "origin_main_page": "Phoenotopia_Wikia"
+      }
+    ],
+    "destination": "Phoenotopia Wiki",
+    "destination_base_url": "phoenotopia.wiki.gg",
+    "destination_platform": "mediawiki",
+    "destination_icon": "phoenotopiawiki.png",
+    "destination_main_page": "Phoenotopia_Wiki",
+    "destination_search_path": "/index.php",
+    "destination_content_path": "/wiki/",
+    "destination_host": "wiki.gg"
+  },
+  {
     "id": "en-picross",
     "origins_label": "Picross Fandom Wiki",
     "origins": [
