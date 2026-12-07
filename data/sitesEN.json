@@ -9914,17 +9914,11 @@
   },
   {
     "id": "en-palia",
-    "origins_label": "Palia Wikis",
+    "origins_label": "Palia Fandom Wiki",
     "origins": [
       {
         "origin": "Palia Fandom Wiki",
         "origin_base_url": "palia.fandom.com",
-        "origin_content_path": "/wiki/",
-        "origin_main_page": "Palia_Wiki"
-      },
-      {
-        "origin": "Palia Wiki",
-        "origin_base_url": "palia.wiki.gg",
         "origin_content_path": "/wiki/",
         "origin_main_page": "Palia_Wiki"
       }
