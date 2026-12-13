@@ -15370,6 +15370,26 @@
     "destination_host": "wiki.gg"
   },
   {
+    "id": "en-wutheringwaves",
+    "origins_label": "Wuthering Waves Fandom Wiki",
+    "origins": [
+      {
+        "origin": "Wuthering Waves Fandom Wiki",
+        "origin_base_url": "wutheringwaves.fandom.com",
+        "origin_content_path": "/wiki/",
+        "origin_main_page": "Wuthering_Waves_Wiki"
+      }
+    ],
+    "destination": "Wuthering Waves Wiki",
+    "destination_base_url": "wutheringwaves.wiki.gg",
+    "destination_platform": "mediawiki",
+    "destination_icon": "wutheringwaveswiki.png",
+    "destination_main_page": "Wuthering_Waves_Wiki",
+    "destination_search_path": "/index.php",
+    "destination_content_path": "/wiki/",
+    "destination_host": "wiki.gg"
+  },
+  {
     "id": "en-wvyern",
     "origins_label": "Wyvern Fandom Wiki",
     "origins": [
