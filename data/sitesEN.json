@@ -2324,7 +2324,7 @@
       }
     ],
     "destination": "Celeste Wiki",
-    "destination_base_url": "celeste.ink",
+    "destination_base_url": "celestegame.wiki",
     "destination_platform": "mediawiki",
     "destination_icon": "celeste.png",
     "destination_main_page": "Main_Page",
