@@ -3173,6 +3173,26 @@
     ]
   },
   {
+    "id": "en-darkesthours",
+    "origins_label": "Darkest Hours Fandom Wiki",
+    "origins": [
+      {
+        "origin": "Darkest Hours Fandom Wiki",
+        "origin_base_url": "darkesthours.fandom.com",
+        "origin_content_path": "/wiki/",
+        "origin_main_page": "Darkest_Hours_Wiki"
+      }
+    ],
+    "destination": "Darkest Hours Wiki",
+    "destination_base_url": "darkesthours.miraheze.org",
+    "destination_platform": "mediawiki",
+    "destination_icon": "darkesthourswiki.png",
+    "destination_main_page": "Main_Page",
+    "destination_search_path": "/w/index.php",
+    "destination_content_path": "/wiki/",
+    "destination_host": "Miraheze"
+  },
+  {
     "id": "en-dashbored",
     "origins_label": "DashBored Fandom Wiki",
     "origins": [
