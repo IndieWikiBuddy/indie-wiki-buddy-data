@@ -1963,7 +1963,10 @@
     "destination_main_page": "Bō:_Path_of_the_Teal_Lotus_Wiki",
     "destination_search_path": "/index.php",
     "destination_content_path": "/wiki/",
-    "destination_host": "wiki.gg"
+    "destination_host": "wiki.gg",
+    "tags": [
+      "official"
+    ]
   },
   {
     "id": "en-boxboy",
