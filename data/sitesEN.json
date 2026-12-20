@@ -9903,6 +9903,25 @@
     "destination_content_path": "/w/"
   },
   {
+    "id": "en-owot",
+    "origins_label": "Our World Of Text Fandom Wiki",
+    "origins": [
+      {
+        "origin": "Our World Of Text Fandom Wiki",
+        "origin_base_url": "owot.fandom.com",
+        "origin_content_path": "/wiki/",
+        "origin_main_page": "Our_World_Of_Text_Wiki"
+      }
+    ],
+    "destination": "Our World of Text Wiki",
+    "destination_base_url": "wiki.ourworldoftext.com",
+    "destination_platform": "mediawiki",
+    "destination_icon": "ourworldoftextwiki.png",
+    "destination_main_page": "Main_Page",
+    "destination_search_path": "/index.php",
+    "destination_content_path": "/wiki/"
+  },
+  {
     "id": "en-oxygennotincluded",
     "origins_label": "Oxygen Not Included Fandom Wiki",
     "origins": [
