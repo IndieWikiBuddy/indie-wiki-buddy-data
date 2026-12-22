@@ -228,14 +228,19 @@ def data_files():
 
 
 def reject_symlinks():
-    """Error on any symlink under data/ or favicons/"""
+    """Error on data/, favicons/, or symlinks."""
     for top in (DATA_DIR, FAVICON_DIR):
-        for dirpath, dirnames, filenames in os.walk(top):
-            for name in dirnames + filenames:
-                full = os.path.join(dirpath, name)
-                if os.path.islink(full):
-                    rel = os.path.relpath(full, ROOT)
-                    err(Loc(rel, path=rel, title=os.path.basename(rel)), "symlinks are not allowed", os.readlink(full))
+        if os.path.islink(top):
+            paths = [top]
+        else:
+            paths = []
+            for dirpath, dirnames, filenames in os.walk(top):
+                for name in dirnames + filenames:
+                    paths.append(os.path.join(dirpath, name))
+        for full in paths:
+            if os.path.islink(full):
+                rel = os.path.relpath(full, ROOT)
+                err(Loc(rel, path=rel, title=os.path.basename(rel)), "symlinks are not allowed", os.readlink(full))
 
 
 KEY_RE = re.compile(r'"([A-Za-z0-9_-]+)"\s*:(?:\s*"([^"]*)")?')
@@ -303,6 +308,10 @@ def main():
         return 1
 
     reject_symlinks()
+    if errors:
+        report()
+        return 1
+
     files, rejected = data_files()
     for filename in rejected:
         floc = Loc(f"data/{filename}", path=f"data/{filename}", title=filename)
