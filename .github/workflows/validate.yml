@@ -6,6 +6,7 @@ on:
 jobs:
   validate:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     permissions:
       contents: read
       pull-requests: write
@@ -51,8 +52,11 @@ jobs:
           [ -f "$report" ] || exit 0
           errors=$(jq '.errors | length' "$report")
           marker='<!-- iwb-validation -->'
-          comment_id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --paginate \
-            --jq ".[] | select(.body | startswith(\"$marker\")) | .id" | head -n1)
+          comment_id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --paginate --jq "
+            .[]
+            | select(.user.login == \"indie-wiki-buddy[bot]\" or .user.login == \"github-actions[bot]\")
+            | select(.body | startswith(\"$marker\"))
+            | .id" | head -n1)
           if [ "$errors" -eq 0 ] && [ -z "$comment_id" ]; then
             exit 0
           fi
