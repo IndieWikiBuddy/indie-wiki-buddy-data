@@ -1,5 +1,5 @@
 name: Request a wiki redirect be added
-description: Request an wiki redirect be added
+description: Request a wiki redirect be added
 title: "Add a wiki redirect: PUT WIKI NAME HERE"
 labels:
   - "type: new wiki"
