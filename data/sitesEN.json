@@ -6241,13 +6241,13 @@
         "origin": "GTA 5 Fextralife wiki",
         "origin_base_url": "gta5.wiki.fextralife.com",
         "origin_content_path": "/",
-        "origin_main_page": "GTA5_Wiki"
+        "origin_main_page": "GTA5 Wiki"
       },
       {
         "origin": "GTA 6 Fextralife wiki",
         "origin_base_url": "gta6.wiki.fextralife.com",
         "origin_content_path": "/",
-        "origin_main_page": "Grand_Theft_Auto_VI_Wiki"
+        "origin_main_page": "Grand Theft Auto VI Wiki"
       }
     ],
     "destination": "GTA Wiki",
